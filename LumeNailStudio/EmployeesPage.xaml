@@ -1,0 +1,124 @@
+﻿<Page x:Class="LumeNailStudio.EmployeesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="EmployeesPage" Background="Transparent">
+
+    <ScrollViewer>
+        <StackPanel Margin="25">
+            <TextBlock Text="👩‍💼 Наши сотрудники" FontSize="28" FontWeight="Bold" 
+                       Foreground="#FF6B3E2E" Margin="0,0,0,25"/>
+
+            <!-- Сотрудник 1 -->
+            <Border Background="White" CornerRadius="15" Padding="20" Margin="0,0,0,15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border Background="#FF6B3E2E" CornerRadius="50" Width="80" Height="80" 
+                            HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <TextBlock Text="👩" FontSize="45" HorizontalAlignment="Center" 
+                                   VerticalAlignment="Center"/>
+                    </Border>
+
+                    <StackPanel Grid.Column="1" Margin="15,0,0,0">
+                        <TextBlock Text="Анна Ковалева" FontSize="20" FontWeight="Bold" Foreground="#FF6B3E2E"/>
+                        <TextBlock Text="📞 +7 (999) 123-45-67" FontSize="14" Margin="0,8,0,0"/>
+                        <TextBlock Text="✉️ anna@lume.ru" FontSize="14" Margin="0,3,0,0"/>
+                        <TextBlock Text="💅 Услуги: Маникюр, Педикюр, SPA-уход" FontSize="14" 
+                                   Foreground="#FF8B5E4A" Margin="0,8,0,0"/>
+                        <TextBlock Text="⭐ Опыт работы: 5 лет" FontSize="13" Foreground="#FFB8860B" Margin="0,3,0,0"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Сотрудник 2 -->
+            <Border Background="White" CornerRadius="15" Padding="20" Margin="0,0,0,15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border Background="#FF8B5E4A" CornerRadius="50" Width="80" Height="80" 
+                            HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <TextBlock Text="💅" FontSize="45" HorizontalAlignment="Center" 
+                                   VerticalAlignment="Center"/>
+                    </Border>
+
+                    <StackPanel Grid.Column="1" Margin="15,0,0,0">
+                        <TextBlock Text="Мария Соколова" FontSize="20" FontWeight="Bold" Foreground="#FF6B3E2E"/>
+                        <TextBlock Text="📞 +7 (999) 234-56-78" FontSize="14" Margin="0,8,0,0"/>
+                        <TextBlock Text="✉️ maria@lume.ru" FontSize="14" Margin="0,3,0,0"/>
+                        <TextBlock Text="💅 Услуги: Маникюр, Покрытие гель-лак, Дизайн ногтей" FontSize="14" 
+                                   Foreground="#FF8B5E4A" Margin="0,8,0,0"/>
+                        <TextBlock Text="⭐ Опыт работы: 3 года" FontSize="13" Foreground="#FFB8860B" Margin="0,3,0,0"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Сотрудник 3 -->
+            <Border Background="White" CornerRadius="15" Padding="20" Margin="0,0,0,15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border Background="#FFA0715A" CornerRadius="50" Width="80" Height="80" 
+                            HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <TextBlock Text="✨" FontSize="45" HorizontalAlignment="Center" 
+                                   VerticalAlignment="Center"/>
+                    </Border>
+
+                    <StackPanel Grid.Column="1" Margin="15,0,0,0">
+                        <TextBlock Text="Елена Морозова" FontSize="20" FontWeight="Bold" Foreground="#FF6B3E2E"/>
+                        <TextBlock Text="📞 +7 (999) 345-67-89" FontSize="14" Margin="0,8,0,0"/>
+                        <TextBlock Text="✉️ elena@lume.ru" FontSize="14" Margin="0,3,0,0"/>
+                        <TextBlock Text="💅 Услуги: Наращивание, Дизайн ногтей, Маникюр" FontSize="14" 
+                                   Foreground="#FF8B5E4A" Margin="0,8,0,0"/>
+                        <TextBlock Text="⭐ Опыт работы: 7 лет" FontSize="13" Foreground="#FFB8860B" Margin="0,3,0,0"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Сотрудник 4 -->
+            <Border Background="White" CornerRadius="15" Padding="20" Margin="0,0,0,15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border Background="#FFD4B8A8" CornerRadius="50" Width="80" Height="80" 
+                            HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <TextBlock Text="💆" FontSize="45" HorizontalAlignment="Center" 
+                                   VerticalAlignment="Center"/>
+                    </Border>
+
+                    <StackPanel Grid.Column="1" Margin="15,0,0,0">
+                        <TextBlock Text="Дарья Волкова" FontSize="20" FontWeight="Bold" Foreground="#FF6B3E2E"/>
+                        <TextBlock Text="📞 +7 (999) 456-78-90" FontSize="14" Margin="0,8,0,0"/>
+                        <TextBlock Text="✉️ daria@lume.ru" FontSize="14" Margin="0,3,0,0"/>
+                        <TextBlock Text="💅 Услуги: SPA-уход, Педикюр, Покрытие гель-лак" FontSize="14" 
+                                   Foreground="#FF8B5E4A" Margin="0,8,0,0"/>
+                        <TextBlock Text="⭐ Опыт работы: 4 года" FontSize="13" Foreground="#FFB8860B" Margin="0,3,0,0"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Информация о найме -->
+            <Border Background="White" CornerRadius="15" Padding="20" Margin="0,20,0,0">
+                <StackPanel>
+                    <TextBlock Text="💼 Вакансии" FontSize="20" FontWeight="Bold" 
+                               Foreground="#FF6B3E2E" Margin="0,0,0,12"/>
+                    <TextBlock Text="Мы всегда рады талантливым мастерам!" FontSize="14" Margin="0,5"/>
+                    <TextBlock Text="📞 По вопросам трудоустройства: +7 (999) 000-11-22" FontSize="14" 
+                               Foreground="#FF6B3E2E" Margin="0,8,0,0"/>
+                    <TextBlock Text="✉️ hr@lume.ru" FontSize="14" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>
